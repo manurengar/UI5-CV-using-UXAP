@@ -1,0 +1,50 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+	xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form"
+	xmlns:core="sap.ui.core"
+	xmlns="sap.m">
+	<VBox class="sapUiSmallMargin">
+		<f:Form id="CareerForm" editable="true">
+			<f:layout>
+				<f:ColumnLayout labelCellsLarge="4" columnsM="1" columnsL="1" columnsXL="1" emptyCellsLarge="0"></f:ColumnLayout>
+			</f:layout>
+			<f:formContainers>
+				<f:FormContainer title="Job History">
+					<f:formElements>
+						<f:FormElement label="{i18n>jobTitle1}">
+							<f:fields>
+								<Text text="{i18n>jobDescription1}"></Text>
+							</f:fields>
+						</f:FormElement>
+						<f:FormElement label="{i18n>jobTitle2}">
+							<f:fields>
+								<Text text="{i18n>jobDescription2}"></Text>
+							</f:fields>
+						</f:FormElement>
+					</f:formElements>
+				</f:FormContainer>
+
+				<f:FormContainer title="Education">
+					<f:formElements>
+						<f:FormElement label="{i18n>eduTitle1}">
+							<f:fields>
+								<Text text="{i18n>eduDescription1}"></Text>
+							</f:fields>
+						</f:FormElement>
+						<f:FormElement label="{i18n>eduTitle2}">
+							<f:fields>
+								<Text text="{i18n>eduDescription2}"></Text>
+							</f:fields>
+						</f:FormElement>
+						<f:FormElement label="{i18n>eduTitle3}">
+							<f:fields>
+								<Text text="{i18n>eduDescription3}"></Text>
+							</f:fields>
+						</f:FormElement>
+
+					</f:formElements>
+				</f:FormContainer>
+			</f:formContainers>
+		</f:Form>
+	</VBox>
+</mvc:View>

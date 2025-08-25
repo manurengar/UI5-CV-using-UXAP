@@ -1,0 +1,46 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+  xmlns:l="sap.ui.layout"
+  xmlns:f="sap.ui.layout.form"
+  xmlns:core="sap.ui.core"
+  xmlns="sap.m">
+  <VBox class="sapUiSmallMargin">
+    <f:Form id="CertificationForm" editable="true">
+      <f:layout>
+        <f:ColumnLayout labelCellsLarge="4" columnsM="1" columnsL="1" columnsXL="1" emptyCellsLarge="0"></f:ColumnLayout>
+      </f:layout>
+      <f:formContainers>
+        <f:FormContainer title="SAP Certifications">
+          <f:formElements>
+            <f:FormElement label="{i18n>certTitle1}">
+              <f:fields>
+                <Text text="{i18n>certDescription1}"></Text>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="{i18n>certTitle2}">
+              <f:fields>
+                <Text text="{i18n>certDescription2}"></Text>
+              </f:fields>
+            </f:FormElement>
+          </f:formElements>
+        </f:FormContainer>
+
+        <f:FormContainer title="Language">
+          <f:formElements>
+            <f:FormElement label="{i18n>langTitle1}">
+              <f:fields>
+                <Text text="{i18n>langDescription1}"></Text>
+                <ProgressIndicator class="sapUiSmallMarginBottom" percentValue="60" displayValue="60%" showValue="true" state="None" />
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="{i18n>langTitle2}">
+              <f:fields>
+                <Text text="{i18n>langDescription2}"></Text>
+                <ProgressIndicator class="sapUiSmallMarginBottom" percentValue="100"  displayValue="100%" showValue="true" state="Success" />
+              </f:fields>
+            </f:FormElement>
+          </f:formElements>
+        </f:FormContainer>
+      </f:formContainers>
+    </f:Form>
+  </VBox>
+</mvc:View>

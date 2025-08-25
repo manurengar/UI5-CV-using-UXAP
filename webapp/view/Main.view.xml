@@ -1,0 +1,98 @@
+<mvc:View xmlns:form="sap.ui.layout.form"
+	xmlns:cards="sap.f.cards" controllerName="mrg.strada.controller.Main" displayBlock="true"
+	xmlns="sap.m"
+	xmlns:v="sap.ui.vbm"
+	xmlns:uxap="sap.uxap"
+	xmlns:career="mrg.strada.SharedBlocks.Career"
+	xmlns:certif="mrg.strada.SharedBlocks.Certifications"
+	xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns:core="sap.ui.core" core:require="{
+		formatter: 'mrg/strada/model/formatter'
+	}">
+	<uxap:ObjectPageLayout id="ObjectPageLayout" subSectionLayout="TitleOnLeft" showTitleInHeaderContent="true" upperCaseAnchorBar="false">
+		<uxap:headerTitle>
+			<uxap:ObjectPageDynamicHeaderTitle >
+
+				<uxap:breadcrumbs>
+					<Breadcrumbs currentLocationText="About me">
+						<Link text="Home"></Link>
+					</Breadcrumbs>
+				</uxap:breadcrumbs>
+
+				<!--This section belongs to the header Title when contracted-->
+				<!--1st one is the Title content-->
+				<uxap:snappedHeading>
+					<FlexBox fitContainer="true" alignItems="Center">
+						<Avatar src="../images/profile.jpg" class="sapUiTinyMarginEnd"></Avatar>
+						<Title text="Manuel Rentero" wrapping="true"></Title>
+					</FlexBox>
+				</uxap:snappedHeading>
+				<!--2nd one is the Subtitle content-->
+				<uxap:snappedContent>
+					<Text text="Senior ABAP &amp; UI5 Developer"></Text>
+				</uxap:snappedContent>
+
+				<!--This section belongs to the header Title when is expanded-->
+				<uxap:expandedHeading>
+					<Title text="Manuel Rentero" wrapping="true"></Title>
+				</uxap:expandedHeading>
+
+				<uxap:expandedContent>
+					<Text text="Senior ABAP &amp; UI5 Developer"></Text>
+				</uxap:expandedContent>
+
+				<uxap:snappedTitleOnMobile>
+					<Title text="Senior UI5 Developer"></Title>
+				</uxap:snappedTitleOnMobile>
+
+				<!--This buttons will appear on the top right corner for all header Titles-->
+				<uxap:actions>
+					<Button text="Edit" type="Emphasized"></Button>
+					<Button text="Delete" type="Transparent"></Button>
+					<Button text="Copy" type="Transparent"></Button>
+				</uxap:actions>
+			</uxap:ObjectPageDynamicHeaderTitle>
+		</uxap:headerTitle>
+
+		<uxap:headerContent>
+
+			<FlexBox wrap="Wrap" fitContainer="true">
+				<Avatar src="../images/profile2.jpg" displaySize="L"></Avatar>
+				<f:SimpleForm width="60rem">
+					<Label text="Phone number"></Label>
+					<Link text="+34 615 286 092" href="tel:+34615286092"></Link>
+					<Label text="Email"></Label>
+					<Link text="manuelrentero@outlook.com" href="mailto:manuelrentero@outlook.com"></Link>
+					<Label text="Address"></Label>
+					<Text text="Spain, Jaén, Rus, 23430"></Text>
+					<Label visible="false"></Label>
+					<HBox alignItems="Center" alignContent="Center">
+						<Image src="../images/link.jpg" class="sapUiTinyMarginEnd"></Image>
+						<Link text="Linkedin" target="_blank" href="https://www.linkedin.com/in/manuel-rentero-garc%C3%ADa-6a4010214/"></Link>
+					</HBox>
+				</f:SimpleForm>
+			</FlexBox>
+		</uxap:headerContent>
+
+		<!--Body Sections-->
+		<uxap:sections>
+
+			<uxap:ObjectPageSection titleUppercase="false" title="Timeline Progression">
+				<uxap:subSections>
+					<uxap:ObjectPageSubSection title="Professional Career">
+						<uxap:blocks>
+							<career:CareerBlock id="career"/>
+						</uxap:blocks>
+					</uxap:ObjectPageSubSection>
+					<uxap:ObjectPageSubSection title="SAP Certifications">
+						<uxap:blocks>
+							<certif:CertificationBlock id="certification"/>
+						</uxap:blocks>
+					</uxap:ObjectPageSubSection>
+				</uxap:subSections>
+			</uxap:ObjectPageSection>
+		</uxap:sections>
+	</uxap:ObjectPageLayout>
+</mvc:View>
